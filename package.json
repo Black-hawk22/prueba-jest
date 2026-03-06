@@ -1,0 +1,17 @@
+{
+  "name": "fm556",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "testMatch": ["<rootDir>/sumar.test.ts"],
+    "testPathIgnorePatterns": ["/node_modules/", "/venv/", "/AppData/"]
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "@types/jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  }
+}
